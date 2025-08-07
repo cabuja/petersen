@@ -1,0 +1,138 @@
+/* DESCARGAS */
+.centerDescargas {
+	width: 80%;
+	height: auto;
+	text-align: left;
+	display: -webkit-flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-pack: center;
+	-webkit-box-align: center;
+
+	display: -moz-flex;
+	-moz-box-orient: horizontal;
+	-moz-box-pack: center;
+	-moz-box-align: center;
+
+	display: flex;
+	box-orient: horizontal;
+	box-pack: center;
+	box-align: center;
+
+	flex-wrap: wrap;
+  	justify-content: space-around;
+  	text-align: center;
+
+}
+
+.floatDescargas {
+	width: 100%;
+	height: auto;
+	text-align: left;
+	display: -webkit-flex;
+	-webkit-box-orient: horizontal;
+	-webkit-box-pack: center;
+	-webkit-box-align: center;
+
+	display: -moz-flex;
+	-moz-box-orient: horizontal;
+	-moz-box-pack: center;
+	-moz-box-align: center;
+
+	display: flex;
+	box-orient: horizontal;
+	box-pack: center;
+	box-align: center;
+
+	flex-wrap: wrap;
+  	justify-content: space-around;
+  	text-align: center;
+
+}
+
+.descargas {
+	width: 190px;
+	min-height: 250px;
+	float: left;
+	padding-bottom: 10px;
+	background-color: #FFF;
+	margin: 5px;
+	box-shadow: 0px 0px 30px #CCC;
+	-webkit-box-shadow: 0px 0px 30px #CCC;
+	-moz-box-shadow: 0px 0px 30px #CCC;
+	-o-box-shadow: 0px 0px 30px #CCC;
+}
+
+.titleDescargas {
+	width: 100%;
+	min-height: 35px;
+	float: left;
+	text-align: center;
+	font-size: 16px;
+	color: #333;
+	font-weight: 300;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.txtDescargas {
+	width: 100%;
+	min-height: 35px;
+	float: left;
+	text-align: center;
+	font-size: 14px;
+	color: #333;
+	font-weight: 300;
+	margin-top: 5px;
+	margin-bottom: 5px;
+}
+
+.txtDescargas p {
+	margin: 0px !important;
+}
+
+.iconDescargas {
+	font-size: 70px;
+	text-align: center;
+	color: #333;
+	float: left;
+	width: 100%;
+	min-height: 90px;
+}
+
+.iconDescargas img {
+	max-width: 190px;
+}
+
+.btnDescargas {
+	width: auto;
+	height: 35px;
+	float: left;
+	text-align: center;
+	background-color: #2196F3;
+	font-size: 14px;
+	font-weight: 300;
+	color: #FFF;
+	padding: 10px;
+	border-radius: 6px;
+	-webkit-border-radius: 6px;
+	-moz-border-radius: 6px;
+	-o-border-radius: 6px;
+	box-shadow: 0px 3px 0px #0D47A1;
+	-webkit-box-shadow: 0px 3px 0px #0D47A1;
+	-moz-box-shadow: 0px 3px 0px #0D47A1;
+	-o-box-shadow: 0px 3px 0px #0D47A1;
+	transition: all 0.3s;
+}
+
+.btnDescargas i {
+	font-size: 18px;
+	vertical-align: middle;
+}
+
+.btnDescargas:hover {
+	background-color: #37474F;
+	box-shadow: 0px 3px 0px #37474F;
+	-webkit-box-shadow: 0px 3px 0px #37474F;
+	-moz-box-shadow: 0px 3px 0px #37474F;
+	-o-box-shadow: 0px 3px 0px #37474F;
+}

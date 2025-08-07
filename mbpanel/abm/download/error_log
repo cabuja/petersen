@@ -1,0 +1,219 @@
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:26:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:26:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:26:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[13-Feb-2025 11:26:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 72
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 102
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[13-Feb-2025 11:27:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idProduct in /home/petersen/public_html/mbpanel/abm/download/index.php on line 12
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 11:28:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:07:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idProduct in /home/petersen/public_html/mbpanel/abm/download/index.php on line 12
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idProduct in /home/petersen/public_html/mbpanel/abm/download/index.php on line 12
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:08:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:08:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[13-Feb-2025 13:08:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:15:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:15:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[13-Feb-2025 13:15:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:15:40 America/Argentina/Buenos_Aires] PHP Warning:  include(../../inc/FormLogin.php): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[13-Feb-2025 13:15:40 America/Argentina/Buenos_Aires] PHP Warning:  include(): Failed opening '../../inc/FormLogin.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 72
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 102
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[13-Feb-2025 13:17:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:17:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/download/editFileDownload.php on line 129
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined property: stdClass::$id_download in /home/petersen/public_html/mbpanel/abm/download/editFileDownload.php on line 136
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined property: stdClass::$downloadId_download in /home/petersen/public_html/mbpanel/abm/download/editFileDownload.php on line 137
+[13-Feb-2025 13:18:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined property: stdClass::$name_download in /home/petersen/public_html/mbpanel/abm/download/editFileDownload.php on line 138
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:18:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[13-Feb-2025 13:45:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:45:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[13-Feb-2025 13:45:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:45:19 America/Argentina/Buenos_Aires] PHP Warning:  include(../../inc/FormLogin.php): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[13-Feb-2025 13:45:19 America/Argentina/Buenos_Aires] PHP Warning:  include(): Failed opening '../../inc/FormLogin.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[13-Feb-2025 13:59:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:59:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[13-Feb-2025 13:59:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:59:13 America/Argentina/Buenos_Aires] PHP Warning:  include(../../inc/FormLogin.php): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[13-Feb-2025 13:59:13 America/Argentina/Buenos_Aires] PHP Warning:  include(): Failed opening '../../inc/FormLogin.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 62
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:49:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:49:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:49:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[24-Apr-2025 10:49:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 72
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 102
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 10:53:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 72
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 102
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 10:56:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 10:56:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[24-Apr-2025 11:22:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[03-Jun-2025 13:32:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:00:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:01:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:01:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameNews in /home/petersen/public_html/mbpanel/abm/download/addDownload.php on line 6
+[17-Jun-2025 13:01:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 72
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Download.class.php on line 102
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[17-Jun-2025 13:04:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[17-Jun-2025 13:04:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/download/index.php on line 5
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idProduct in /home/petersen/public_html/mbpanel/abm/download/index.php on line 12
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 12
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30
+[17-Jun-2025 13:05:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: file_download in /home/petersen/public_html/mbpanel/abm/download/get/getDownload.php on line 30

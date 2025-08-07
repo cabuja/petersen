@@ -1,0 +1,15 @@
+[13-Feb-2025 13:06:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[13-Feb-2025 13:06:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[13-Feb-2025 13:06:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[13-Feb-2025 13:06:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31
+[13-Feb-2025 13:06:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/task/ajax/ajaxGetList.php on line 36
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/abm/task/page.php on line 31

@@ -1,0 +1,513 @@
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 11:28:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:28:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:28:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:28:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 11:28:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:19:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:19:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:19:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:19:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 13:21:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:21:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:21:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:21:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 13:21:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 16:47:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 16:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 16:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 16:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 16:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 10:48:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:48:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 10:48:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 10:48:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 10:48:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:22:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:22:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[24-Apr-2025 11:23:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:23:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:23:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:23:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[24-Apr-2025 11:24:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:24:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:24:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:24:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:24:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:24:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:24:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:24:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:24:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[24-Apr-2025 11:27:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:27:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:27:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:27:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:27:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 11:36:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 11:36:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 11:36:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 11:36:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:31:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:31:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:31:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:31:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:36:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:37:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:37:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:37:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:37:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:37:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:37:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[24-Apr-2025 12:41:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[24-Apr-2025 12:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[03-Jun-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:05:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:05:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:05:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:05:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:05:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[03-Jun-2025 13:23:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:23:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:25:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:25:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:25:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:25:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:28:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:28:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:28:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:28:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:28:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:31:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:31:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:31:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:31:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:35:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:35:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:35:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:35:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:35:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[03-Jun-2025 13:38:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:38:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:38:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:38:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[03-Jun-2025 13:38:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:00:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[17-Jun-2025 13:00:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[17-Jun-2025 13:00:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[17-Jun-2025 13:00:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:04:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:04:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:04:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 13:05:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:38:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:38:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:38:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:38:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:38:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:39:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:39:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cat in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:41:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:41:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:42:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 72
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:42:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:42:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxDelProduct.php on line 52
+[01-Aug-2025 15:42:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/page.php on line 31
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:46:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:46:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:46:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:46:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:46:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:46:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:46:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:46:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:47:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:47:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:47:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:47:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:47:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64
+[01-Aug-2025 15:47:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:47:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 44
+[01-Aug-2025 15:47:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/products/ajax/ajaxGetListProducts.php on line 64

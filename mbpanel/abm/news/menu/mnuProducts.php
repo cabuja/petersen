@@ -1,0 +1,1 @@
+<div class="btnSubMenu" onclick="location.href='addNews.php'"><i class="fa fa-plus-circle"></i> ALTA DE NOTICIAS</div>

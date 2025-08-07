@@ -1,0 +1,1 @@
+<div class="btnSubMenu" onclick="location.href='addDownload.php'"><i class="fa fa-plus-circle"></i> ALTA DE ARCHIVO</div>

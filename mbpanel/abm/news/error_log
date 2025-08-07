@@ -1,0 +1,23 @@
+[13-Feb-2025 13:06:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/news/index.php on line 5
+[13-Feb-2025 13:06:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:06:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/news/get/getNews.php on line 38
+[13-Feb-2025 13:22:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:22:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/news/index.php on line 5
+[13-Feb-2025 13:22:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:22:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/news/get/getNews.php on line 38
+[13-Feb-2025 13:22:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:22:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: idNews in /home/petersen/public_html/mbpanel/abm/news/editNews.php on line 6
+[13-Feb-2025 13:22:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:22:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/news/index.php on line 5
+[13-Feb-2025 13:22:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:22:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/news/get/getNews.php on line 38
+[24-Apr-2025 10:49:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:49:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/news/index.php on line 5
+[24-Apr-2025 10:49:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:49:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/news/get/getNews.php on line 38
+[03-Jun-2025 13:32:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/news/index.php on line 5
+[03-Jun-2025 13:32:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: cont_registro in /home/petersen/public_html/mbpanel/abm/news/get/getNews.php on line 38

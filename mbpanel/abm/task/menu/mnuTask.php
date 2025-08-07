@@ -1,0 +1,1 @@
+<div class="btnSubMenu" onclick="location.href='addTask.php'"><i class="fa fa-plus-circle"></i> ALTA DE TAREA</div>

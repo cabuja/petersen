@@ -1,0 +1,142 @@
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:05:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[13-Feb-2025 13:06:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:06:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[13-Feb-2025 13:06:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:06:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:22:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 10:48:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:08:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:08:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:08:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:09:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:09:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:09:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:25:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:36:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[24-Apr-2025 11:36:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:36:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[24-Apr-2025 11:36:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:36:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:25:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[03-Jun-2025 13:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:25:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 44
+[03-Jun-2025 13:25:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:25:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:32:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:32:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 2
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: id in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 3
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[01-Aug-2025 15:39:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57

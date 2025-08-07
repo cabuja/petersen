@@ -1,0 +1,1 @@
+<div class="btnSubMenu" onclick="location.href='addCategories.php'"><i class="fa fa-plus-circle"></i> ALTA DE CATEGORIAS PRINCIPALES</div>

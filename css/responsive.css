@@ -1,0 +1,380 @@
+@media screen and (max-width:1390px) {
+	.row {
+		margin:0;
+	}
+}
+
+@media screen and (max-width:1020px) {
+	.row {
+		margin:0;
+	}
+
+	.container {
+		width: 95%;
+	}
+
+	footer {
+		height: auto;
+	}
+
+	.contentSocialHeader {
+		right: 10px;
+	}
+
+	.contentServicesHome {
+		justify-content: center;
+	}
+
+	.titleServiceHome {
+		width: auto;
+	}
+
+	.columnLeftPedidos {
+		padding-right: 1%;
+		width: 49%;
+	}
+
+	.contentDetProduct p {
+		width: 95%;
+		margin:0;
+	}
+}
+
+
+@media screen and (max-width:990px) {
+	.center {
+		width: 100%;
+		float: left;
+	}
+	.contentDetProduct {
+		width: 100%;
+	}
+	.contentDetProduct img {
+		margin: 10px;
+		float: none !important;
+	}
+
+	.boxServiceHome {
+		width: 30%;
+		height: auto;
+	}
+
+	.txtServiceHome  {
+		width: 100%;
+		height: auto;
+	}
+
+	.titleService p {
+		font-size: 40px;
+		margin: 0;
+	}
+
+	.rslides_container img {
+		width: 100%;
+	}
+
+	.columnLeft {
+		width: 100%;
+		margin-top: 20px;
+	}
+
+	.columnRight {
+		width: 100%;
+	}
+
+	.titleDetailProduct h2 {
+		width: 100%;
+		margin-top: 5px;
+		margin-bottom: 5px;
+	}
+
+	.logo {
+		width: 100%;
+	}
+
+	.centerLogo {
+		width: 95%;
+	}
+
+	.lineLogobg {
+		width: 80%;
+	}
+
+	.logo h2 {
+		float: left;
+	}
+
+	.floatImgPrensa {
+		width: 100%;
+		margin-left: 0;
+	}
+
+	.centerDescargas {
+		width: 100%;
+	}
+
+	.wrapper {
+		display: block;
+		z-index: 9000;
+	}
+
+	#botonera {
+		display: none;
+	}
+
+	header {
+		margin-top: 48px
+	}
+
+	.contentService {
+		padding-top: 180px;
+	}
+}
+
+@media screen and (max-width:750px) {
+
+	header {
+		height: auto;
+	}
+
+	.contentDetProduct img {
+		width: 90%;
+	}
+
+	#botonera nav ul {
+		justify-content: space-around;
+	}
+
+	header {
+		position: relative;
+		border-bottom:0;
+	}
+
+	.contentService {
+		margin-top:0;
+		padding-top: 0px;
+	}
+}
+
+@media screen and (max-width:575px) {
+	.lineLogobg {
+		width: 70%;
+	}
+
+	.logo {
+		margin-top: 0px;
+		margin-bottom: 4px;
+	}
+
+	.logo h1 {
+		font-size: 19px;
+		padding-left: 12%;
+	}
+
+	.logo h2 {
+		padding-left: 12%;
+		font-size: 14px;
+	}
+
+	.lineLogobg img {
+		width: 100%;
+	}
+
+	.logo .isoLogo {
+		margin-top: -24px;
+		margin-left: -43px;
+		height: 55px;
+	}
+}
+
+@media screen and (max-width:575px) {
+	.contentImgDetail {
+		width: 100%;
+	}
+
+	.contentImgDetail img {
+		width: 100%;
+	}
+
+	.imgDetailBig {
+		width: 100%;
+	}
+
+	.precioDetail p {
+		margin:5px;
+	}
+
+	.facebook {
+		display: none;
+	}
+
+	.slogan {
+		width: 100%;
+		float: left;
+		text-align: center;
+	}
+
+	.slogan h1 {
+		padding-top: 0px;
+	}
+
+	.logo {
+		width: 100%;
+		margin-left: 0;
+	}
+
+	#botonera nav li {
+		padding: 10px;
+		margin: 5px;
+		background-color: #EEE;
+	}
+}
+
+@media screen and (max-width:575px) {
+	.columnLeftPedidos {
+		padding: 1%;
+		width: 94%;
+	}
+
+	.titleRightPedidos p {
+		text-align: center;
+	}
+
+	.titleLeftPedidos p {
+		text-align: center;
+		margin-top: 0px;
+		margin-left: 0px;
+		margin-bottom: 0px;
+		margin: 10px;
+	}
+
+	.contentSocialHeader {
+		display: none;
+	}
+}
+
+@media screen and (max-width:575px) {
+
+	.socialIcon {
+		margin-bottom: 10px;
+	}
+
+	.txtRightPedidos p {
+		width: 100%;
+		float: left;
+	}
+
+	.titleLeftPedidos {
+		height: auto;
+	}
+
+	.txtRightContacto p {
+		float: left;
+	}
+
+	.contentDetProduct img {
+		width: 96%;
+		margin:0;
+	}
+
+	#mi-mapa {
+		margin-top: 0;
+	}
+}
+
+@media screen and (max-width:500px) {
+	.boxServiceHome {
+		width: 100%;
+	}
+
+	.titleService p {
+	    font-size: 26px;
+	    margin-bottom: 20px;
+	    border-bottom: 1px solid #FAFAFA;
+	}
+
+	.boxServiceHome {
+		border-bottom: 1px solid #D2077A;
+	}
+}
+
+@media screen and (max-width:500px) {
+	.logo h1 {
+        font-size: 17px;
+        padding-left: 6%;
+    }
+
+	.logo h2 {
+        padding-left: 6%;
+        font-size: 12px;
+    }
+
+	.logo .isoLogo {
+        margin-top: -19px;
+        margin-left: -36px;
+        height: 45px;
+    }
+}
+
+@media screen and (max-width:430px) {
+	.lineLogobg {
+		width: 73%;
+	}
+
+	.logo h1 {
+		font-size: 16px;
+		font-weight: 800;
+	}
+
+	.logo .isoLogo {
+		width: 120px;
+		margin-top: -20px;
+		margin-left: -33px;
+	}
+
+	.btnCatHome {
+		width: 380px;
+	}
+
+	.contentCatHome {
+		margin-top: 0;
+	}
+
+	.imgNotice {
+		width: 100%;
+	}
+
+	.imgNotice img {
+		max-width: 90%;
+		width: 90%;
+	}
+
+	
+}
+
+@media screen and (max-width:350px) {
+	.logo h1 {
+		font-size: 14px;
+		padding-right: 4%;
+	}
+
+	.logo h2 {
+		padding-right: 4%;
+		font-size: 11px;
+	}
+
+	.logo {
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+}
+
+@media screen and (max-width:320px) {
+	.lineLogobg {
+		width: 73%
+	}
+
+	.btnCatHome {
+		width: 300px;
+	}
+}

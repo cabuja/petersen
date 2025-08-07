@@ -1,0 +1,402 @@
+[29-May-2022 20:37:06 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[29-May-2022 20:37:06 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[29-May-2022 20:37:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[29-May-2022 20:37:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[29-May-2022 20:37:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[29-May-2022 20:37:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[29-May-2022 20:37:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[29-May-2022 20:37:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[04-Feb-2024 07:52:16 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[04-Feb-2024 07:52:16 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[05-Feb-2024 20:38:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[05-Feb-2024 20:38:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[06-Feb-2024 19:36:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[06-Feb-2024 19:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[08-Feb-2024 07:58:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[08-Feb-2024 07:58:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[11-Feb-2024 14:51:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[11-Feb-2024 14:51:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2024 16:01:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2024 16:01:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-Feb-2024 06:32:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-Feb-2024 06:32:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[18-Feb-2024 18:53:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[18-Feb-2024 18:53:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[21-Feb-2024 15:02:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[21-Feb-2024 15:02:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[26-Feb-2024 03:22:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[26-Feb-2024 03:22:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[28-Feb-2024 13:39:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[28-Feb-2024 13:39:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[07-Mar-2024 20:50:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[07-Mar-2024 20:50:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[10-Mar-2024 16:12:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[10-Mar-2024 16:12:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[14-Mar-2024 20:31:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[14-Mar-2024 20:31:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[16-Mar-2024 11:15:06 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[16-Mar-2024 11:15:06 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[19-Mar-2024 10:31:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[19-Mar-2024 10:31:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Mar-2024 06:17:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Mar-2024 06:17:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[28-Mar-2024 11:45:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[28-Mar-2024 11:45:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[30-Mar-2024 12:23:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[30-Mar-2024 12:23:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[02-Apr-2024 20:07:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[02-Apr-2024 20:07:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[04-Apr-2024 02:54:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[04-Apr-2024 02:54:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[04-Apr-2024 17:36:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[04-Apr-2024 17:36:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[06-Apr-2024 07:45:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[06-Apr-2024 07:45:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[18-Apr-2024 15:19:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[18-Apr-2024 15:19:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[20-Apr-2024 19:41:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[20-Apr-2024 19:41:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Apr-2024 23:41:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Apr-2024 23:41:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Apr-2024 08:16:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2024 08:16:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[28-Apr-2024 08:08:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[28-Apr-2024 08:08:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[02-May-2024 05:52:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[02-May-2024 05:52:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[04-May-2024 03:46:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[04-May-2024 03:46:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[06-May-2024 01:31:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[06-May-2024 01:31:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[07-May-2024 09:49:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[07-May-2024 09:49:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[10-May-2024 14:27:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[10-May-2024 14:27:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[12-May-2024 18:47:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[12-May-2024 18:47:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[14-May-2024 18:03:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[14-May-2024 18:03:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-May-2024 13:16:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-May-2024 13:16:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[16-May-2024 22:30:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[16-May-2024 22:30:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[19-May-2024 05:09:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[19-May-2024 05:09:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[21-May-2024 11:27:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[21-May-2024 11:27:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[30-Jul-2024 16:43:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[30-Jul-2024 16:43:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2024 09:52:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2024 09:52:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[02-Aug-2024 20:57:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[02-Aug-2024 20:57:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[08-Aug-2024 03:03:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[08-Aug-2024 03:03:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[10-Aug-2024 05:59:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[10-Aug-2024 05:59:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-Aug-2024 02:32:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-Aug-2024 02:32:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[16-Aug-2024 00:25:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[16-Aug-2024 00:25:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[17-Aug-2024 21:25:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Aug-2024 21:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[19-Aug-2024 15:37:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[19-Aug-2024 15:37:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[23-Aug-2024 09:11:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[23-Aug-2024 09:11:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[25-Aug-2024 09:53:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[25-Aug-2024 09:53:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[27-Aug-2024 10:44:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[27-Aug-2024 10:44:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[29-Aug-2024 09:07:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[29-Aug-2024 09:07:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[02-Sep-2024 08:55:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[02-Sep-2024 08:55:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[03-Sep-2024 08:17:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Sep-2024 08:17:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[05-Sep-2024 11:28:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[05-Sep-2024 11:28:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[08-Sep-2024 18:06:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[08-Sep-2024 18:06:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Sep-2024 18:28:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Sep-2024 18:28:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[16-Sep-2024 02:24:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[16-Sep-2024 02:24:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Sep-2024 16:19:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Sep-2024 16:19:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Oct-2024 07:23:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Oct-2024 07:23:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[17-Oct-2024 00:42:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Oct-2024 00:42:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Oct-2024 20:04:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Oct-2024 20:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[31-Oct-2024 22:52:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[31-Oct-2024 22:52:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[02-Nov-2024 07:33:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[02-Nov-2024 07:33:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[07-Nov-2024 19:30:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[07-Nov-2024 19:30:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[11-Nov-2024 07:26:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[11-Nov-2024 07:26:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Nov-2024 07:58:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Nov-2024 07:58:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-Nov-2024 19:47:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-Nov-2024 19:47:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[20-Nov-2024 06:08:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[20-Nov-2024 06:08:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Nov-2024 23:18:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Nov-2024 23:18:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[23-Nov-2024 20:40:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[23-Nov-2024 20:40:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[27-Nov-2024 17:25:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[27-Nov-2024 17:25:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[30-Nov-2024 04:39:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[30-Nov-2024 04:39:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[05-Dec-2024 03:04:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[05-Dec-2024 03:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[07-Dec-2024 16:28:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[07-Dec-2024 16:28:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[09-Dec-2024 18:13:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[09-Dec-2024 18:13:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[11-Dec-2024 19:34:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[11-Dec-2024 19:34:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Dec-2024 21:05:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Dec-2024 21:05:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-Dec-2024 22:48:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-Dec-2024 22:48:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[20-Dec-2024 04:46:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[20-Dec-2024 04:46:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[22-Dec-2024 15:23:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[22-Dec-2024 15:23:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Dec-2024 09:56:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Dec-2024 09:56:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[25-Dec-2024 18:39:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[25-Dec-2024 18:39:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:01:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:01:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:02:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:02:53 America/Argentina/Buenos_Aires] PHP Fatal error:  Call to a member function query() on null in /home/petersen/public_html/mbpanel/class/Access.class.php on line 19
+[13-Feb-2025 11:03:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:03:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:05:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:05:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:05:21 America/Argentina/Buenos_Aires] PHP Fatal error:  Call to undefined function mcrypt_encrypt() in /home/petersen/public_html/mbpanel/class/Access.class.php on line 25
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 11:28:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:28:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:28:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:28:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:03:29 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:03:29 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 13:03:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:03:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:03:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 13:04:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:05:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:05:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:05:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:21:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:21:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:21:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:21:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:21:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:23:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:23:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:23:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:23:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:23:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 13:23:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:23:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 15:05:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 15:05:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 15:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 16:46:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 16:46:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 17:52:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:52:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:47:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:47:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:59:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:59:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:59:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:59:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 10:59:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:22:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:22:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:22:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:22:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:23:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:23:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:23:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:23:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:23:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:25:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:25:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Apr-2025 11:27:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:27:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[24-Apr-2025 13:27:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 13:27:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[03-Jun-2025 13:04:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:04:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:23:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:23:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:40:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:40:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:40:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:40:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:40:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[03-Jun-2025 13:40:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:40:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[17-Jun-2025 13:00:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:00:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[17-Jun-2025 13:00:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:00:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:00:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[17-Jun-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Jun-2025 23:25:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Jun-2025 23:25:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Jul-2025 05:50:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Jul-2025 05:50:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[09-Jul-2025 10:15:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[09-Jul-2025 10:15:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[10-Jul-2025 00:05:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[10-Jul-2025 00:05:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[11-Jul-2025 23:24:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[11-Jul-2025 23:24:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[15-Jul-2025 03:40:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[15-Jul-2025 03:40:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[16-Jul-2025 21:17:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[16-Jul-2025 21:17:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[18-Jul-2025 20:02:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[18-Jul-2025 20:02:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[23-Jul-2025 03:05:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[23-Jul-2025 03:05:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[24-Jul-2025 20:22:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Jul-2025 20:22:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[26-Jul-2025 14:02:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[26-Jul-2025 14:02:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[28-Jul-2025 07:40:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[28-Jul-2025 07:40:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[30-Jul-2025 01:16:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[30-Jul-2025 01:16:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2025 13:04:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 15:37:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:37:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2025 15:37:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:37:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:37:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2025 15:37:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:37:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:37:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: recordar in /home/petersen/public_html/mbpanel/get/getAccess.php on line 37
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: id_usuario in /home/petersen/public_html/mbpanel/get/getAccess.php on line 45
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: search in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: state in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: page in /home/petersen/public_html/mbpanel/inc/dashboard.php on line 9
+[01-Aug-2025 15:47:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:47:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19

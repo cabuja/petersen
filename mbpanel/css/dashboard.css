@@ -1,0 +1,71 @@
+@import url(http://fonts.googleapis.com/css?family=Roboto+Condensed:400,700,300);
+@import url('https://fonts.googleapis.com/css?family=Josefin+Sans:400,600,700');
+
+.contentDashboard {
+	width: 90%;
+	height: auto;
+	padding-top:60px;
+	margin-left: 5%;
+	display: -webkit-flex !important;
+	-webkit-box-orient: horizontal;
+	-webkit-box-pack: center;
+	-webkit-box-align: center;
+
+	display: -moz-flex !important;
+	-moz-box-orient: horizontal;
+	-moz-box-pack: center;
+	-moz-box-align: center;
+
+	display: flex !important;
+	box-orient: horizontal;
+	box-pack: center;
+	box-align: center;
+
+	flex-wrap: wrap;
+  	justify-content: space-around;
+}
+
+.dashboardTask {
+	width: 45%;
+	height: 550px;
+	overflow: hidden;
+	background-color: #FFF;
+  	box-shadow: 0px 0px 10px #CCC;
+  	-webkit-box-shadow: 0px 0px 10px #CCC;
+  	-moz-box-shadow: 0px 0px 10px #CCC;
+  	-o-box-shadow: 0px 0px 10px #CCC;
+}
+
+.dashboardProducts {
+	width: 45%;
+	height: 300px;
+	background-color: #FFF;
+  	box-shadow: 0px 0px 10px #CCC;
+  	-webkit-box-shadow: 0px 0px 10px #CCC;
+  	-moz-box-shadow: 0px 0px 10px #CCC;
+  	-o-box-shadow: 0px 0px 10px #CCC;
+}
+
+.dashboardTitle {
+	width: 100%;
+	height: 40px;
+	text-align: left;
+	padding-left: 2%;
+	background-color: #EEE;
+	align-items: center;
+}
+
+.dashboardTitle h3 {
+	font-family: 'Josefin Sans', sans-serif;
+	font-size: 16px;
+	font-weight: 700;
+	color: #666;
+	margin: 0;
+	align-items: center;
+	padding-top: 5px;
+}
+
+.listTaskDashboard {
+	width: 100%;
+	height: auto;
+}

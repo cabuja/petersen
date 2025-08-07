@@ -1,0 +1,9 @@
+[13-Feb-2025 13:06:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:06:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/task/index.php on line 5
+[13-Feb-2025 13:06:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/task/index.php on line 5
+[24-Apr-2025 11:23:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: accion in /home/petersen/public_html/mbpanel/abm/task/index.php on line 5
+[03-Jun-2025 13:32:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2

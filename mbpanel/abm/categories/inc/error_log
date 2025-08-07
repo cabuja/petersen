@@ -1,0 +1,14 @@
+[13-Feb-2025 13:05:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:05:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:06:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:06:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[13-Feb-2025 13:22:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[13-Feb-2025 13:22:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:36:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[24-Apr-2025 11:36:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[24-Apr-2025 11:36:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:25:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57
+[03-Jun-2025 13:25:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: updateCat in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 40
+[03-Jun-2025 13:25:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/categories/inc/setCategories.php on line 57

@@ -1,0 +1,880 @@
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:26:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 11:26:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 11:28:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:04:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:04:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:04:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:04:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 13:04:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:05:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:05:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:05:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:05:39 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:07:02 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:07:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[13-Feb-2025 13:07:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[13-Feb-2025 13:07:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[13-Feb-2025 13:07:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:07:23 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 13:19:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:19:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:19:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:19:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 13:19:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:20:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:20:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 13:20:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 13:20:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:20:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:20:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:20:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:20:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:20:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:20:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:20:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 13:20:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 13:21:00 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 13:21:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 13:21:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: recordar in /home/petersen/public_html/mbpanel/inc/formLogin.php on line 19
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 15:05:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 15:05:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 16:46:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 16:47:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 16:47:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 16:47:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 16:47:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:01:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:01:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:01:28 America/Argentina/Buenos_Aires] PHP Warning:  include(../../inc/FormLogin.php): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 130
+[13-Feb-2025 17:01:28 America/Argentina/Buenos_Aires] PHP Warning:  include(): Failed opening '../../inc/FormLogin.php' for inclusion (include_path='.:/opt/alt/php56/usr/share/pear:/opt/alt/php56/usr/share/php') in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 130
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 17:52:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[13-Feb-2025 17:52:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:52:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:52:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:52:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:52:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:52:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:52:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:52:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:56:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:56:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:56:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:56:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:56:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:56:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:56:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:56:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:56:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:56:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:56:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:56:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:56:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:56:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:56:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:57:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:57:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:57:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:57:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:57:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:57:33 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:57:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:57:33 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:45 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:45 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 17:59:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 17:59:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 17:59:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 17:59:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 18:00:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 18:00:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 18:00:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 18:00:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 18:00:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 18:00:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 18:00:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[13-Feb-2025 18:00:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[13-Feb-2025 18:00:30 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 10:48:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:09:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:09:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:09:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:09:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:09:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:09:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:19:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:19:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:19:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:19:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:19:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:19:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:20:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:20:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:20:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:20:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:20:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:22:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:22:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:23:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:23:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:23:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:23:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:23:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:23:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:23:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:23:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:24:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:24:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:24:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:24:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:24:47 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:24:47 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:25:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:27:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:27:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:27:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:27:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:27:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:27:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:31:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:31:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:31:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:31:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:31:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:31:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:31:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:31:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:31:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:31:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:32:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:32:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:32:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:32:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:32:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:32:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:32:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:32:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:32:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:32:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:33:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:33:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:33:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:33:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:33:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:35:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:35:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 11:35:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 11:35:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 11:35:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  copy(): Filename cannot be empty in /home/petersen/public_html/mbpanel/class/Products.class.php on line 192
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  getimagesize(../../images/products/d41d8cd98f00b204e9800998ecf8427e--BB1DEAF4-245B-507A-0455-876E4162D2F0-big.): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 5
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  Division by zero in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 10
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagecreatetruecolor(): Invalid image dimensions in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 13
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagecopyresampled() expects parameter 1 to be resource, boolean given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagedestroy() expects parameter 1 to be resource, null given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  getimagesize(../../images/products/d41d8cd98f00b204e9800998ecf8427e--BB1DEAF4-245B-507A-0455-876E4162D2F0-small.): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 5
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  Division by zero in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 10
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagecreatetruecolor(): Invalid image dimensions in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 13
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagecopyresampled() expects parameter 1 to be resource, boolean given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Warning:  imagedestroy() expects parameter 1 to be resource, null given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[24-Apr-2025 11:36:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:36:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 11:36:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 109
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 11:36:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 12:31:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:31:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:31:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 12:31:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 12:31:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 12:31:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:33:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:33:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:33:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:34:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:34:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:34:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[24-Apr-2025 12:34:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:35:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:35:06 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:35:06 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:35:06 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[24-Apr-2025 12:36:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:11 America/Argentina/Buenos_Aires] PHP Strict Standards:  Only variables should be passed by reference in /home/petersen/public_html/mbpanel/abm/products/upload.php on line 51
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:36:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:36:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:36:58 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:36:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[24-Apr-2025 12:36:58 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 12:37:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[24-Apr-2025 12:37:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[24-Apr-2025 12:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[24-Apr-2025 12:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[24-Apr-2025 12:37:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:37:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[24-Apr-2025 12:40:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[24-Apr-2025 12:41:19 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:04:35 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:04:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:04:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[03-Jun-2025 13:04:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[03-Jun-2025 13:04:38 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[03-Jun-2025 13:04:38 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:05:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:05:34 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:23:51 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:23:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:24:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:24:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:24:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:24:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:24:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:24:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:24:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:24:10 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:25:07 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:25:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:26:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:26:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[03-Jun-2025 13:26:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[03-Jun-2025 13:26:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[03-Jun-2025 13:26:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:27:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:28:04 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:28:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:28:50 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:28:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:28:50 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:30:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:30:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:30:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:30:24 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:30:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:30:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:30:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:30:56 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:31:10 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:32:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:32:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:32:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:32:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:32:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:33:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:33:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:33:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:33:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:33:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 109
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:34:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:34:09 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:34:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:13 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:34:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:34:13 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:34:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:36:32 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:36:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:36:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:36:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:36:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:37:01 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:04 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:37:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:37:25 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:37:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[03-Jun-2025 13:37:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[03-Jun-2025 13:37:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[03-Jun-2025 13:37:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[03-Jun-2025 13:37:43 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:37:48 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[03-Jun-2025 13:38:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:38:21 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:38:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[03-Jun-2025 13:38:21 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[03-Jun-2025 13:38:37 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[17-Jun-2025 13:00:46 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:04:08 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:04:12 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:14 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:04:14 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:04:18 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[01-Aug-2025 13:04:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[01-Aug-2025 13:04:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[01-Aug-2025 13:04:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:04:28 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:36 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 109
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 109
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:44 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 109
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:04:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:04:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:04:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[01-Aug-2025 13:04:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[01-Aug-2025 13:04:55 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[01-Aug-2025 13:04:55 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  copy(): Filename cannot be empty in /home/petersen/public_html/mbpanel/class/Products.class.php on line 192
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  getimagesize(../../images/products/d41d8cd98f00b204e9800998ecf8427e--A55A430B-BE65-DB7D-D22F-4E37FE51EE00-big.): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 5
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  Division by zero in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 10
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagecreatetruecolor(): Invalid image dimensions in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 13
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagecopyresampled() expects parameter 1 to be resource, boolean given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagedestroy() expects parameter 1 to be resource, null given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  getimagesize(../../images/products/d41d8cd98f00b204e9800998ecf8427e--A55A430B-BE65-DB7D-D22F-4E37FE51EE00-small.): failed to open stream: No such file or directory in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 5
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  Division by zero in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 10
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagecreatetruecolor(): Invalid image dimensions in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 13
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagecopyresampled() expects parameter 1 to be resource, boolean given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 14
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: img in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Warning:  imagedestroy() expects parameter 1 to be resource, null given in /home/petersen/public_html/mbpanel/functions/redim_img.php on line 19
+[01-Aug-2025 13:05:17 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:05:20 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:05:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:22 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:22 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:05:27 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:05:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:05:53 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:05:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: s in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 185
+[01-Aug-2025 13:05:53 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: checked in /home/petersen/public_html/mbpanel/abm/products/editProducts.php on line 256
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 13:06:03 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[01-Aug-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[01-Aug-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[01-Aug-2025 13:06:05 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 15:38:52 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:39:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: idNews in /home/petersen/public_html/mbpanel/abm/products/editImgProducts.php on line 144
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:39:15 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:39:26 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:39:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:39:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:39:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:39:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[01-Aug-2025 15:39:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[01-Aug-2025 15:39:59 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[01-Aug-2025 15:39:59 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 15:40:49 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 15:40:54 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: cat in /home/petersen/public_html/mbpanel/abm/products/index.php on line 125
+[01-Aug-2025 15:40:57 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:41:12 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:42:11 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:42:40 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
+[01-Aug-2025 15:42:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:42:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: codigo in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 7
+[01-Aug-2025 15:42:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: nameProducts in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 8
+[01-Aug-2025 15:42:41 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: categoria in /home/petersen/public_html/mbpanel/abm/products/addProducts.php on line 9
+[01-Aug-2025 15:42:41 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 140
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: categories in /home/petersen/public_html/mbpanel/class/Products.class.php on line 242
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined variable: date in /home/petersen/public_html/mbpanel/class/Products.class.php on line 174
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 1 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 7
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  Undefined offset: 2 in /home/petersen/public_html/mbpanel/functions/formatDate.php on line 8
+[01-Aug-2025 15:43:31 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/class/DB.class.php on line 2
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  A session had already been started - ignoring session_start() in /home/petersen/public_html/mbpanel/inc/logo.php on line 2
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: all in /home/petersen/public_html/mbpanel/abm/products/index.php on line 117
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: search in /home/petersen/public_html/mbpanel/abm/products/index.php on line 124
+[01-Aug-2025 15:43:42 America/Argentina/Buenos_Aires] PHP Notice:  Undefined index: page in /home/petersen/public_html/mbpanel/abm/products/index.php on line 126
